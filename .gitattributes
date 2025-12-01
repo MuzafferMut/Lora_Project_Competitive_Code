@@ -1,0 +1,2 @@
+outputs/** linguist-vendored
+*.jinja linguist-vendored
